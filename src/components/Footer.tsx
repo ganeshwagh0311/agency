@@ -113,13 +113,45 @@ export function Footer() {
         </div>
 
         {/* Bottom copyright and compliance */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-xs font-mono text-slate-500">
-          <p>© {currentYear} DRISHAK AGENCY. ALL RIGHTS RESERVED.</p>
-          <div className="flex gap-6">
-            <Link to="#" className="hover:text-slate-700 dark:hover:text-slate-400 transition-colors">PRIVACY POLICY</Link>
-            <Link to="#" className="hover:text-slate-700 dark:hover:text-slate-400 transition-colors">TERMS OF SERVICE</Link>
-          </div>
-        </div>
+        
+<div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-xs font-mono text-slate-500">
+  <div className="flex flex-col sm:flex-row items-center gap-2 text-center">
+    <p>
+      © {currentYear} DRISHAK AGENCY. ALL RIGHTS RESERVED.
+    </p>
+
+    <span className="hidden sm:inline">|</span>
+
+    <p>
+      Website Designed by{" "}
+      <a
+        href="https://www.codesseven.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="font-bold hover:text-slate-700 dark:hover:text-slate-300 transition-colors"
+      >
+        CodesSeven Technologies Pvt Ltd.
+      </a>
+    </p>
+  </div>
+
+  <div className="flex gap-6">
+    <Link
+      to="#"
+      className="hover:text-slate-700 dark:hover:text-slate-400 transition-colors"
+    >
+      PRIVACY POLICY
+    </Link>
+
+    <Link
+      to="#"
+      className="hover:text-slate-700 dark:hover:text-slate-400 transition-colors"
+    >
+      TERMS OF SERVICE
+    </Link>
+  </div>
+</div>
+
       </div>
     </footer>
   );
